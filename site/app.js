@@ -4,7 +4,7 @@ const NETS = {
   youtube: { name: 'YouTube', unit: 'Abos', url: (h) => `https://www.youtube.com/@${h}`, posts: 'Videos', stats: ['views', 'posts', 'likes'], gap: { views: 'keine Angabe', likes: 'nur mit API-Schlüssel', posts: 'keine Angabe' } },
 };
 const METRICS = [['followers', 'Follower'], ['views', 'Aufrufe'], ['likes', 'Likes']];
-const OLD = 90 * 60e3;
+const OLD = 50 * 60e3; // three missed readings
 const $ = (id) => document.getElementById(id);
 let latest = null, history = {}, offline = false, range = 'day', metric = 0;
 
@@ -191,7 +191,7 @@ function renderPosts() {
 }
 
 function renderHow() {
-  $('how').textContent = 'TikTok und YouTube werden von der öffentlichen Profilseite gelesen, Instagram nur über die offizielle Schnittstelle. Gemessen wird alle 15 Minuten, GitHub startet eine Messung aber oft später. Eine offene Seite holt neue Zahlen jede Minute von selbst.';
+  $('how').textContent = 'TikTok und YouTube werden von der öffentlichen Profilseite gelesen, Instagram nur über die offizielle Schnittstelle. Gemessen wird etwa alle 15 Minuten. Eine offene Seite holt neue Zahlen jede Minute von selbst.';
 }
 
 /* ---------- loading ---------- */
