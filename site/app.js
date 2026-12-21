@@ -1,5 +1,5 @@
 const NETS = {
-  instagram: { name: 'Instagram', unit: 'Follower', url: (h) => `https://www.instagram.com/${h}/`, embed: (h) => `https://www.instagram.com/${h}/embed/`, posts: 'Beiträge', stats: ['views', 'likes', 'posts'], gap: { views: 'ohne Freigabe', likes: 'keine Angabe', posts: 'keine Angabe' } },
+  instagram: { name: 'Instagram', unit: 'Follower', url: (h) => `https://www.instagram.com/${h}/`, posts: 'Beiträge', stats: ['views', 'likes', 'posts'], gap: { views: 'ohne Freigabe', likes: 'keine Angabe', posts: 'keine Angabe' } },
   tiktok: { name: 'TikTok', unit: 'Follower', url: (h) => `https://www.tiktok.com/@${h}`, embed: (h) => `https://www.tiktok.com/embed/@${h}`, posts: 'Videos', stats: ['likes', 'posts', 'views'], gap: { views: 'im Profil nicht öffentlich', likes: 'keine Angabe', posts: 'keine Angabe' } },
   youtube: { name: 'YouTube', unit: 'Abos', url: (h) => `https://www.youtube.com/@${h}`, posts: 'Videos', stats: ['views', 'posts', 'likes'], gap: { views: 'keine Angabe', likes: 'nur mit API-Schlüssel', posts: 'keine Angabe' } },
 };
@@ -95,7 +95,7 @@ function renderHead() {
 const SAY = {
   not_connected: (n) => ['Nicht verbunden', n === 'instagram' ? 'Instagram gibt Zahlen nur über einen eigenen Zugang heraus. Der ist noch nicht eingerichtet.' : 'Für dieses Netzwerk ist noch kein Profil eingetragen.'],
   not_found: (n, d) => ['Nicht gefunden', `Unter @${d.handle} antwortet noch kein Profil.`],
-  failed: (n) => ['Keine Antwort', `${NETS[n].name} hat beim letzten Versuch keine Zahlen geliefert.`],
+  failed: (n, d) => d.reason === 'api_error_190' ? ['Zugang abgelaufen', `Der Zugang zu ${NETS[n].name} muss einmal erneuert werden.`] : ['Keine Antwort', `${NETS[n].name} hat beim letzten Versuch keine Zahlen geliefert.`],
   ok: (n) => ['Noch keine Zahl', `${NETS[n].name} zeigt bei einem neuen Profil noch keinen Zähler. Sobald dort einer steht, erscheint er hier.`],
 };
 function renderNet(n) {
@@ -179,12 +179,12 @@ function renderPosts() {
     h('b', {}, p.title || 'Ohne Titel'),
     h('span', { class: 'meta' }, [NETS[p.n].name, p.views !== null && p.views !== undefined && short(p.views) + ' Aufrufe', p.likes !== null && p.likes !== undefined && short(p.likes) + ' Likes', p.date && dayMonth(Date.parse(p.date))].filter(Boolean).join(', ')))));
   if ($('players').querySelector('iframe')) return;
-  const can = names.filter((n) => NETS[n].embed && latest.networks[n]?.handle && latest.networks[n].status !== 'not_found');
+  const can = names.filter((n) => NETS[n].embed && latest.networks[n]?.handle && val(n, 'posts') > 0);
   const frames = h('div', { class: 'frames' });
   const kids = [
     !all.length && h('p', { class: 'empty' }, 'Noch keine Beiträge, die sich öffentlich auslesen lassen.'),
-    can.length && h('div', {}, h('p', {}, `${list(can.map((n) => NETS[n].name))} zeigen Beiträge nur im eigenen Fenster. Es lädt direkt von dort, erst wenn du tippst.`.replace(/^(\S+) zeigen/, '$1 zeigt')),
-      h('div', { class: 'open' }, can.map((n) => h('button', { type: 'button', onclick: (e) => { e.target.remove(); frames.append(h('iframe', { src: NETS[n].embed(latest.networks[n].handle), title: `${NETS[n].name}-Profil`, loading: 'lazy' })); } }, `${NETS[n].name} einblenden`)))),
+    can.length && h('div', {}, h('p', {}, 'Die Aufrufe einzelner TikTok-Videos stehen nur im Fenster von TikTok selbst. Es lädt direkt von dort, erst wenn du tippst.'),
+      h('div', { class: 'open' }, can.map((n) => h('button', { type: 'button', onclick: (e) => { e.target.remove(); frames.append(h('iframe', { src: NETS[n].embed(latest.networks[n].handle), title: `${NETS[n].name}-Profil`, loading: 'lazy' })); } }, `${NETS[n].name}-Videos einblenden`)))),
     can.length && frames,
   ].filter(Boolean);
   $('players').replaceChildren(...kids);
