@@ -1,0 +1,48 @@
+{
+ "networks": {
+  "instagram": {
+   "handle": "playdownhillgame",
+   "status": "not_connected",
+   "reason": "token_missing",
+   "triedAt": "2026-12-21T21:40:55.486Z",
+   "readAt": null,
+   "source": null,
+   "approx": false,
+   "values": null,
+   "latest": []
+  },
+  "tiktok": {
+   "handle": "playdownhillgame",
+   "status": "ok",
+   "reason": null,
+   "triedAt": "2026-12-21T21:40:55.486Z",
+   "readAt": "2026-12-21T21:40:55.486Z",
+   "source": "public_profile",
+   "approx": false,
+   "values": {
+    "followers": 0,
+    "views": null,
+    "likes": 0,
+    "posts": 0
+   },
+   "latest": []
+  },
+  "youtube": {
+   "handle": "playdownhillgame",
+   "status": "ok",
+   "reason": "numbers_hidden",
+   "triedAt": "2026-12-21T21:40:55.486Z",
+   "readAt": "2026-12-21T21:40:55.486Z",
+   "source": "public_profile",
+   "approx": false,
+   "values": {
+    "followers": null,
+    "views": null,
+    "likes": null,
+    "posts": null
+   },
+   "latest": []
+  }
+ },
+ "checkedAt": "2026-12-21T21:40:55.486Z"
+}

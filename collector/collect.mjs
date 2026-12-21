@@ -1,7 +1,7 @@
 // Reads all networks once, keeps the last good value of each, appends good reads to the history.
 //   node collector/collect.mjs           normal run
 //   node collector/collect.mjs --probe   checks the readers against two large public profiles, writes nothing
-import { readFile, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import * as sources from './sources.mjs';
 
 const file = (name) => new URL(`../site/${name}`, import.meta.url);
@@ -55,5 +55,6 @@ for (const name of Object.keys(history)) {
 }
 
 latest.checkedAt = now.toISOString();
+await mkdir(file('data/'), { recursive: true });
 await writeFile(file('data/latest.json'), JSON.stringify(latest, null, 1));
 await writeFile(file('data/history.json'), JSON.stringify(history).replace(/\],\[/g, '],\n[') + '\n');
