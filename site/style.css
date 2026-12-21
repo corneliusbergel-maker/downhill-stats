@@ -31,7 +31,7 @@ dl, dd, dt { margin: 0; }
 .sums { display: flex; gap: clamp(20px, 6vw, 44px); padding-bottom: 6px; }
 .sums dt { font-size: clamp(14px, 1.1vw, 17px); }
 .sums dd { font-family: Downhill, sans-serif; font-size: clamp(27px, 3.4vw, 56px); line-height: 1.05; white-space: nowrap; }
-.sums small { display: block; font: 600 13px/1.3 system-ui, -apple-system, 'Segoe UI', sans-serif; white-space: normal; max-width: 13em; }
+.sums small { display: block; font: 600 clamp(13px, .95vw, 18px)/1.3 system-ui, -apple-system, 'Segoe UI', sans-serif; white-space: normal; max-width: 13em; }
 
 /* ---------- three networks ---------- */
 .nets { display: grid; margin-top: calc(var(--gap) - var(--drop)); }
@@ -44,14 +44,14 @@ dl, dd, dt { margin: 0; }
 .net header a { margin-left: auto; font-size: 14px; text-decoration-thickness: 2px; text-underline-offset: 3px; padding: 10px 0; overflow-wrap: anywhere; text-align: right; }
 .num { font-size: min(124px, calc(92cqw / var(--w, 1))); line-height: .8; white-space: nowrap; margin: 24px 0 12px; }
 .word { font-size: min(52px, 11.5cqw); line-height: 1; margin: 26px 0 10px; text-transform: uppercase; }
-.unit { font-size: 18px; font-weight: 750; }
+.unit { font-size: clamp(18px, 1.15vw, 26px); font-weight: 750; }
 .unit span { font-weight: 600; }
 .say { max-width: 34em; }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 20px 0 14px; }
 .stats dt { font-size: 14px; }
-.stats dd { font-size: 23px; font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.stats dd { font-size: clamp(23px, 1.5vw, 34px); font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums; }
 .stats dd.none { font-size: 14px; font-weight: 600; line-height: 1.3; }
-.read { font-size: 14px; }
+.read { font-size: clamp(14px, .85vw, 18px); }
 .read.old { display: inline-block; font-weight: 750; border: 2px solid currentColor; padding: 5px 9px; }
 
 .instagram { background: var(--pink); }
@@ -62,11 +62,13 @@ dl, dd, dt { margin: 0; }
 .youtube { background: var(--cream); color: var(--ink); }
 .youtube header svg { fill: var(--red); }
 .youtube .screen { background: var(--red); color: var(--cream); border-radius: 26px; padding: 26px 24px 20px; margin: 20px 0 0; container-type: inline-size; position: relative; overflow: hidden; }
+.youtube .screen + .read { margin-top: 14px; }
 .youtube .screen .num { margin: 0 0 10px; }
 .youtube .screen .word { margin: 0 0 8px; font-size: min(48px, 13cqw); }
 
 /* ---------- growth ---------- */
 .growth { padding: clamp(34px, 4vw, 72px) var(--edge) clamp(40px, 5vw, 84px); }
+.pick button { font-size: clamp(16px, 1vw, 21px); }
 .growth-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 18px 40px; }
 .picks { display: flex; flex-wrap: wrap; gap: 10px 26px; }
 .pick { display: flex; }
@@ -113,22 +115,31 @@ footer p { max-width: 62em; }
 
 /* ---------- tablet and desktop: networks side by side, still cut by the same slope ---------- */
 @media (min-width: 740px) {
+  :root { --drop: clamp(76px, 9.5vw, 210px); }
+  .hero-main { margin-top: clamp(20px, 1.8vw, 40px); }
+  .big { font-size: min(clamp(150px, 27vw, 460px), max(250px, 37vh), calc(97cqw / var(--w, 1))); }
   .hero-main { grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: clamp(28px, 6vw, 120px); }
+  .sums dd { font-size: clamp(30px, 4.7vw, 104px); }
   .sums { flex-direction: column; gap: clamp(8px, 1.1vw, 20px); padding: 0; margin-bottom: calc(var(--drop) * -.42); }
   .nets { --s: clamp(44px, 5vw, 86px); grid-template-columns: 1fr 1fr 1fr; clip-path: polygon(0 0, 100% var(--drop), 100% 100%, 0 calc(100% - var(--drop))); }
   .net { margin-top: 0; padding: 0 calc(var(--s) + clamp(4px, 1vw, 26px)) clamp(26px, 2.6vw, 44px); clip-path: polygon(var(--s) 0, 100% 0, calc(100% - var(--s)) 100%, 0 100%); }
-  .net.instagram { padding-top: calc(var(--drop) * .33 + clamp(26px, 3vw, 52px)); padding-bottom: calc(var(--drop) + 20px); padding-left: var(--edge); clip-path: polygon(0 0, 100% 0, calc(100% - var(--s)) 100%, 0 100%); }
-  .net.tiktok { padding-top: calc(var(--drop) * .67 + clamp(26px, 3vw, 52px)); margin-left: calc(var(--gap) - var(--s)); }
-  .net.youtube { padding-top: calc(var(--drop) + clamp(26px, 3vw, 52px)); margin-left: calc(var(--gap) - var(--s)); padding-right: var(--edge); clip-path: polygon(var(--s) 0, 100% 0, 100% 100%, 0 100%); }
+  .net.instagram { padding-top: calc(var(--drop) * .33 + clamp(22px, 2.2vw, 48px)); padding-bottom: calc(var(--drop) + 20px); padding-left: var(--edge); clip-path: polygon(0 0, 100% 0, calc(100% - var(--s)) 100%, 0 100%); }
+  .net.tiktok { padding-top: calc(var(--drop) * .67 + clamp(22px, 2.2vw, 48px)); padding-bottom: calc(var(--drop) * .67 + 26px); margin-left: calc(var(--gap) - var(--s)); }
+  .net.youtube { padding-top: calc(var(--drop) + clamp(22px, 2.2vw, 48px)); padding-bottom: calc(var(--drop) * .34 + 26px); margin-left: calc(var(--gap) - var(--s)); padding-right: var(--edge); clip-path: polygon(var(--s) 0, 100% 0, 100% 100%, 0 100%); }
   .net header { flex-wrap: wrap; gap: 4px 12px; }
   .net header a { margin: 0; flex-basis: 100%; text-align: left; padding: 4px 0; }
   .num { font-size: min(210px, calc(92cqw / var(--w, 1))); }
   .word { font-size: min(64px, 13cqw); }
   .stats { grid-template-columns: 1fr; gap: 6px; }
   .stats div { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; border-top: 2px solid currentColor; padding-top: 6px; }
-  .stats dt { font-size: 16px; }
+  .stats dt { font-size: clamp(16px, 1vw, 22px); }
   .stats dd.none { text-align: right; }
   .growth { margin-top: calc(var(--drop) * -.45); }
+}
+@media (min-width: 1260px) {
+  .net header { flex-wrap: nowrap; }
+  .net header a { flex-basis: auto; margin-left: auto; text-align: right; }
+  .net .num { margin-top: 20px; }
 }
 @media (min-width: 740px) and (max-width: 1000px) {
   .net h3 { font-size: 21px; } .net header svg { width: 24px; height: 24px; }
