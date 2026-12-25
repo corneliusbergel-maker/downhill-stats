@@ -4,7 +4,7 @@
    "handle": "playdownhillgame",
    "status": "not_connected",
    "reason": "token_missing",
-   "triedAt": "2026-12-25T18:33:40.818Z",
+   "triedAt": "2026-12-25T18:48:15.855Z",
    "readAt": null,
    "source": null,
    "approx": false,
@@ -15,14 +15,14 @@
    "handle": "playdownhillgame",
    "status": "ok",
    "reason": null,
-   "triedAt": "2026-12-25T18:33:40.818Z",
-   "readAt": "2026-12-25T18:33:40.818Z",
+   "triedAt": "2026-12-25T18:48:15.855Z",
+   "readAt": "2026-12-25T18:48:15.855Z",
    "source": "public_profile",
    "approx": false,
    "values": {
     "followers": 3,
     "views": null,
-    "likes": 8,
+    "likes": 9,
     "posts": 2
    },
    "latest": []
@@ -31,8 +31,8 @@
    "handle": "playdownhillgame",
    "status": "ok",
    "reason": null,
-   "triedAt": "2026-12-25T18:33:40.818Z",
-   "readAt": "2026-12-25T18:33:40.818Z",
+   "triedAt": "2026-12-25T18:48:15.855Z",
+   "readAt": "2026-12-25T18:48:15.855Z",
    "source": "public_profile",
    "approx": false,
    "values": {
@@ -46,7 +46,7 @@
      "title": "There Is a Second Island | Downhill (Roblox)",
      "url": "https://www.youtube.com/shorts/CaNnOZNNv6I",
      "image": "https://i.ytimg.com/vi/CaNnOZNNv6I/mqdefault.jpg",
-     "views": 140
+     "views": 208
     },
     {
      "title": "10 Races on 2 Islands | Downhill (Roblox)",
@@ -63,5 +63,5 @@
    ]
   }
  },
- "checkedAt": "2026-12-25T18:33:40.818Z"
+ "checkedAt": "2026-12-25T18:48:15.855Z"
 }
