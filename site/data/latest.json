@@ -4,7 +4,7 @@
    "handle": "playdownhillgame",
    "status": "not_connected",
    "reason": "token_missing",
-   "triedAt": "2026-12-26T17:56:08.491Z",
+   "triedAt": "2026-12-26T18:10:43.694Z",
    "readAt": null,
    "source": null,
    "approx": false,
@@ -15,14 +15,14 @@
    "handle": "playdownhillgame",
    "status": "ok",
    "reason": null,
-   "triedAt": "2026-12-26T17:56:08.491Z",
-   "readAt": "2026-12-26T17:56:08.491Z",
+   "triedAt": "2026-12-26T18:10:43.694Z",
+   "readAt": "2026-12-26T18:10:43.694Z",
    "source": "public_profile",
    "approx": false,
    "values": {
     "followers": 3,
     "views": null,
-    "likes": 16,
+    "likes": 18,
     "posts": 2
    },
    "latest": []
@@ -31,17 +31,23 @@
    "handle": "playdownhillgame",
    "status": "ok",
    "reason": null,
-   "triedAt": "2026-12-26T17:56:08.491Z",
-   "readAt": "2026-12-26T17:56:08.491Z",
+   "triedAt": "2026-12-26T18:10:43.694Z",
+   "readAt": "2026-12-26T18:10:43.694Z",
    "source": "public_profile",
    "approx": false,
    "values": {
     "followers": 2,
     "views": 1546,
     "likes": null,
-    "posts": 3
+    "posts": 4
    },
    "latest": [
+    {
+     "title": "Skate, Bike or Fly: 3 Ways Down | Downhill (Roblox)",
+     "url": "https://www.youtube.com/shorts/8Dbcfx95NM0",
+     "image": "https://i.ytimg.com/vi/8Dbcfx95NM0/mqdefault.jpg",
+     "views": 81
+    },
     {
      "title": "There Is a Second Island | Downhill (Roblox)",
      "url": "https://www.youtube.com/shorts/CaNnOZNNv6I",
@@ -63,5 +69,5 @@
    ]
   }
  },
- "checkedAt": "2026-12-26T17:56:08.491Z"
+ "checkedAt": "2026-12-26T18:10:43.694Z"
 }
