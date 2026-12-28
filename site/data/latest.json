@@ -4,7 +4,7 @@
    "handle": "playdownhillgame",
    "status": "not_connected",
    "reason": "token_missing",
-   "triedAt": "2026-12-28T17:55:09.954Z",
+   "triedAt": "2026-12-28T18:09:48.240Z",
    "readAt": null,
    "source": null,
    "approx": false,
@@ -15,14 +15,14 @@
    "handle": "playdownhillgame",
    "status": "ok",
    "reason": null,
-   "triedAt": "2026-12-28T17:55:09.954Z",
-   "readAt": "2026-12-28T17:55:09.954Z",
+   "triedAt": "2026-12-28T18:09:48.240Z",
+   "readAt": "2026-12-28T18:09:48.240Z",
    "source": "public_profile",
    "approx": false,
    "values": {
     "followers": 3,
     "views": null,
-    "likes": 25,
+    "likes": 26,
     "posts": 2
    },
    "latest": []
@@ -31,22 +31,28 @@
    "handle": "playdownhillgame",
    "status": "ok",
    "reason": null,
-   "triedAt": "2026-12-28T17:55:09.954Z",
-   "readAt": "2026-12-28T17:55:09.954Z",
+   "triedAt": "2026-12-28T18:09:48.240Z",
+   "readAt": "2026-12-28T18:09:48.240Z",
    "source": "public_profile",
    "approx": false,
    "values": {
     "followers": 3,
     "views": 3130,
     "likes": null,
-    "posts": 5
+    "posts": 6
    },
    "latest": [
+    {
+     "title": "From the Highest Peak to the Sea, No Cuts | Downhill (Roblox)",
+     "url": "https://www.youtube.com/shorts/kETs9dmjH0c",
+     "image": "https://i.ytimg.com/vi/kETs9dmjH0c/mqdefault.jpg",
+     "views": 43
+    },
     {
      "title": "One Jump: Board to Wingsuit to Board | Downhill (Roblox)",
      "url": "https://www.youtube.com/shorts/vFCUyARGwxs",
      "image": "https://i.ytimg.com/vi/vFCUyARGwxs/mqdefault.jpg",
-     "views": 745
+     "views": 741
     },
     {
      "title": "Skate, Bike or Fly: 3 Ways Down | Downhill (Roblox)",
@@ -75,5 +81,5 @@
    ]
   }
  },
- "checkedAt": "2026-12-28T17:55:09.954Z"
+ "checkedAt": "2026-12-28T18:09:48.240Z"
 }
