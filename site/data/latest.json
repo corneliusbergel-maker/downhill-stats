@@ -4,7 +4,7 @@
    "handle": "playdownhillgame",
    "status": "not_connected",
    "reason": "token_missing",
-   "triedAt": "2026-12-29T11:10:55.214Z",
+   "triedAt": "2026-12-29T11:25:34.438Z",
    "readAt": null,
    "source": null,
    "approx": false,
@@ -15,8 +15,8 @@
    "handle": "playdownhillgame",
    "status": "ok",
    "reason": null,
-   "triedAt": "2026-12-29T11:10:55.214Z",
-   "readAt": "2026-12-29T11:10:55.214Z",
+   "triedAt": "2026-12-29T11:25:34.438Z",
+   "readAt": "2026-12-29T11:25:34.438Z",
    "source": "public_profile",
    "approx": false,
    "values": {
@@ -31,8 +31,8 @@
    "handle": "playdownhillgame",
    "status": "ok",
    "reason": null,
-   "triedAt": "2026-12-29T11:10:55.214Z",
-   "readAt": "2026-12-29T11:10:55.214Z",
+   "triedAt": "2026-12-29T11:25:34.438Z",
+   "readAt": "2026-12-29T11:25:34.438Z",
    "source": "public_profile",
    "approx": false,
    "values": {
@@ -81,5 +81,5 @@
    ]
   }
  },
- "checkedAt": "2026-12-29T11:10:55.214Z"
+ "checkedAt": "2026-12-29T11:25:34.438Z"
 }
