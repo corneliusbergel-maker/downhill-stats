@@ -4,7 +4,7 @@
    "handle": "playdownhillgame",
    "status": "not_connected",
    "reason": "token_missing",
-   "triedAt": "2026-12-30T21:09:06.596Z",
+   "triedAt": "2026-12-30T21:23:43.873Z",
    "readAt": null,
    "source": null,
    "approx": false,
@@ -15,24 +15,24 @@
    "handle": "playdownhillgame",
    "status": "ok",
    "reason": null,
-   "triedAt": "2026-12-30T21:09:06.596Z",
-   "readAt": "2026-12-30T21:09:06.596Z",
+   "triedAt": "2026-12-30T21:23:43.873Z",
+   "readAt": "2026-12-30T21:23:43.873Z",
    "source": "public_profile",
    "approx": false,
    "values": {
     "followers": 3,
     "views": null,
-    "likes": 32,
+    "likes": 33,
     "posts": 2
    },
    "latest": []
   },
   "youtube": {
    "handle": "playdownhillgame",
-   "status": "failed",
-   "reason": "page_without_numbers",
-   "triedAt": "2026-12-30T21:09:06.596Z",
-   "readAt": "2026-12-30T20:54:35.011Z",
+   "status": "ok",
+   "reason": null,
+   "triedAt": "2026-12-30T21:23:43.873Z",
+   "readAt": "2026-12-30T21:23:43.873Z",
    "source": "public_profile",
    "approx": false,
    "values": {
@@ -46,7 +46,7 @@
      "title": "5 Wingsuit Tricks in One Flight | Downhill (Roblox)",
      "url": "https://www.youtube.com/shorts/8DDLY-WyN28",
      "image": "https://i.ytimg.com/vi/8DDLY-WyN28/mqdefault.jpg",
-     "views": 88
+     "views": 97
     },
     {
      "title": "50 Hidden Tapes. How Many Can You Find? | Downhill (Roblox)",
@@ -81,5 +81,5 @@
    ]
   }
  },
- "checkedAt": "2026-12-30T21:09:06.596Z"
+ "checkedAt": "2026-12-30T21:23:43.873Z"
 }
